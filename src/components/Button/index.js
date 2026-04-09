@@ -1,8 +1,8 @@
 import { ButtonContainer } from "./styles";
 
-export default function Button() {
+export default function Button({onClick}) {
   return (
-    <ButtonContainer>
+    <ButtonContainer onClick={onClick}>
         Buscar
     </ButtonContainer>
   )
