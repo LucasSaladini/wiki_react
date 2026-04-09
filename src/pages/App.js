@@ -25,13 +25,17 @@ function App() {
     alert('Repositório não encontrado')
   }
 
+  const handleRemoveRepo = (id) => {
+    setRepos(prev => prev.filter(repo => repo.id !== id));
+  }
+
   return (
     <Container>
       <img src={gitLogo} width={72} height={72} alt="Logo do GitHub" />
       <Input value={currentRepo} onChange={(e) => setCurrentRepo(e.target.value)} />
       <Button onClick={handleSearchRepo}/>
       {repos.map(repo => (
-        <ItemRepo repo={repo} />
+        <ItemRepo key={repo.id} repo={repo} handleRemoveRepo={handleRemoveRepo} />
       ))}
     </Container>
   );

@@ -14,9 +14,16 @@ export const ItemContainer = styled.div`
         margin-bottom: 20px;
     }
 
-    a.remove {
+    button.remove {
+        background: transparent;
+        border: 0;
         color: #FF0000;
         margin-top: 20px;
+        cursor: pointer;
+
+        &:hover {
+            color: #FF000080;
+        }
     }
 
     hr {
